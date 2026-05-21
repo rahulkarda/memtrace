@@ -25,5 +25,8 @@ classifiers = [
 ]
 dependencies = []
 
+[project.scripts]
+memtrail = "memtrail.cli:main"
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/memtrail"]
