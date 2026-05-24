@@ -76,6 +76,15 @@ Repo state lives at `~/.memtrail/<repo>.db` by default. Override with
 `commit(remove=[...])` to drop facts, or `commit_snapshot(facts=...)` for full
 replace.
 
+## Visual demo
+
+A pure-stdlib walkthrough that animates the killer flow — learn → poison →
+blame → diff → revert — with a colored commit graph in your terminal:
+
+```bash
+python examples/visual_demo.py
+```
+
 ## Status
 
 `v0.1` — alpha. Zero runtime dependencies. Python ≥ 3.9.
