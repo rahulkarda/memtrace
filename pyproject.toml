@@ -26,6 +26,7 @@ classifiers = [
 dependencies = []
 
 [project.optional-dependencies]
+cli = []
 dev = ["pytest>=7", "pytest-cov", "ruff"]
 
 [project.scripts]
@@ -33,6 +34,19 @@ memtrail = "memtrail.cli:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/memtrail"]
+
+[tool.hatch.build.targets.sdist]
+only-include = [
+    "src/memtrail",
+    "tests",
+    "README.md",
+    "LICENSE",
+    "pyproject.toml",
+]
+exclude = [
+    "**/__pycache__",
+    "**/*.pyc",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
